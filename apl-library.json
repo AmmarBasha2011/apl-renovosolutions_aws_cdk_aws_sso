@@ -1,20 +1,20 @@
 {
-  "name": "renovosolutions_aws_cdk_aws_sso",
-  "package": "renovosolutions.aws-cdk-aws-sso",
-  "version": "1.0.0",
-  "title": "مكتبة renovosolutions_aws_cdk_aws_sso — مكتبة renovosolutions_aws_sso للغة APL للغة APL",
-  "description": "مكتبة renovosolutions_aws_sso للغة APL. كلمات عربية للغة APL تلف حزمة renovosolutions_aws_sso.",
-  "entry": "renovosolutions_aws_cdk_aws_sso_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "renovosolutions.aws-cdk-aws-sso"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "renovosolutions_aws_cdk_aws_sso"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-renovosolutions_aws_cdk_aws_sso"
+ "name": "renovosolutions_aws_cdk_aws_sso",
+ "package": "renovosolutions.aws-cdk-aws-sso",
+ "version": "1.0.0",
+ "title": "مكتبة renovosolutions_aws_cdk_aws_sso للغة APL",
+ "description": "مكتبة renovosolutions_aws_sso للغة APL. كلمات عربية للغة APL تلف حزمة renovosolutions_aws_sso.",
+ "entry": "renovosolutions_aws_cdk_aws_sso_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "renovosolutions.aws-cdk-aws-sso"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "renovosolutions_aws_cdk_aws_sso"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-renovosolutions_aws_cdk_aws_sso"
 }
